@@ -57,14 +57,14 @@ Understand what software engineering actually involves, how its disciplines rela
 
 **0.1 Software Engineering Fundamentals**
 
-- Software development versus software engineering.
-- Software product versus software project.
-- Software lifecycle models.
-- SDLC: Waterfall, Iterative, Incremental, Agile.
-- Software engineering principles.
-- Technical debt and its consequences.
-- Maintainability
-- Reliability
+- [Software development versus software engineering.](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-1_Development_vs_Engineering.md#software-development-vs-software-engineering)
+- [Software product versus software project.](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-2_Product_vs_Project.md#software-product-vs-software-project)
+- [Software lifecycle models.](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-3_Lifecycle_Models.md#software-lifecycle-models)
+<!-- - SDLC: Waterfall, Iterative, Incremental, Agile. -->
+- [Software engineering principles.](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-4_Engineering_Principles.md#engineering-principles)
+- [Technical debt and its consequences.](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-5_Technical_Debts.md#technical-debt-and-its-consequences)
+- [Maintainability](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-6_Maintainability.md#maintainability)
+- [Reliability](https://github.com/Zwe-Zar-Ni/Complete-Software-Engineering-Roadmap/blob/main/PHASE_0_Engineering_Fouondations/01_Software_Enginnering_Fundamentals/0-1-7_Reliability.md#reliability)
 - Scalability
 - Usability.
 - Cost of change throughout the software lifecycle.
