@@ -1,0 +1,28 @@
+body {
+    font-family: Inter;
+    background-color: #10141C;
+    color: #eee;
+    padding: 0.5rem;
+    padding-bottom: 10rem;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+h1,
+h2,
+h3 {
+    color: white;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #354f86;
+    margin-right: 1rem;
+}
+
+a {
+    color: #eee;
+}
